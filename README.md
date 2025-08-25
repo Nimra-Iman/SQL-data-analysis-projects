@@ -1,6 +1,6 @@
 # SQL Data Analysis Projects
 
-Welcome to my SQL-based data analysis portfolio! This repository showcases two practical projects built 
+Welcome to my SQL-based data analysis project! This repository showcases two practical projects built 
 entirely using SQL: a **Pizza Sales Analysis** project and a **Stack Overflow 2024 Developer Survey Analysis**. <br>
 
 
